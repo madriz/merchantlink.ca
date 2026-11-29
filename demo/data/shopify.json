@@ -1,11 +1,11 @@
 {
-  "captured_at": "2026-11-25T19:05:57Z",
+  "captured_at": "2026-11-29T22:13:20Z",
   "source": "Shopify Global Catalog, https://catalog.shopify.com/api/ucp/mcp",
   "status": "ok",
   "query": "65 inch OLED TV Samsung LG",
   "hero": "Cheapest 65-inch OLED TV, Samsung or LG, in Toronto.",
   "catalog_id": "01m7rkz1dmf3b2hj0aqkgbrx4y",
-  "auth_mode": "client credentials token",
+  "auth_mode": "anonymous (no token, lower limits)",
   "catalog_mode": "saved catalog_id",
   "agent_profile": "https://shopify.dev/ucp/agent-profiles/examples/2026-08-25/valid-with-capabilities.json",
   "agent_profile_note": "Shopify's published example profile, used until MerchantLink publishes its own.",
@@ -13,10 +13,10 @@
   "products_returned": 10,
   "product_records_read": 10,
   "non_cad_dropped": 0,
-  "homegadgets_mpn_lookups": 4,
+  "homegadgets_mpn_lookups": 6,
   "homegadgets_mpn_not_carried": [
     "QN65S95H",
-    "QN65S90F"
+    "OLED65B3PUA"
   ],
   "references": [
     {
@@ -26,9 +26,33 @@
       "hg_name": "65\" OLED S90H 4K Samsung Vision AI Smart TV (2026)",
       "best_new_price_cad": 1998,
       "retailer": "2001 Audio Video",
-      "retailer_count": 29,
+      "retailer_count": 28,
       "observed_at": null,
       "condition_status": null
+    },
+    {
+      "mpn": "OLED65G6SUB",
+      "source": "HomeGadgets get_price by MPN (Toronto)",
+      "hg_product_id": "6a182824-bc75-4f98-8a0e-ac8956063dee",
+      "hg_name": "65 Inch LG OLED evo AI G6 4K Smart TV 2026",
+      "hg_model": "OLED65G6SUB",
+      "best_new_price_cad": 2797.99,
+      "retailer": "Costco",
+      "retailer_count": 20,
+      "observed_at": "2026-11-28T11:02:31.561697+00:00",
+      "condition_status": "assumed_new"
+    },
+    {
+      "mpn": "OLED65C6PUA",
+      "source": "HomeGadgets get_price by MPN (Toronto)",
+      "hg_product_id": "e64f6194-da22-41aa-b37d-1e98df1a5545",
+      "hg_name": "65 Inch LG OLED evo AI C6 4K Smart TV 2026",
+      "hg_model": "OLED65C6PUA",
+      "best_new_price_cad": 1997.99,
+      "retailer": "2001 Audio Video",
+      "retailer_count": 20,
+      "observed_at": "2026-11-28T19:30:24.865565+00:00",
+      "condition_status": "assumed_new"
     },
     {
       "mpn": "OLED65B6EUA",
@@ -38,21 +62,21 @@
       "hg_model": "OLED65B6EUA",
       "best_new_price_cad": 1297.99,
       "retailer": "Costco",
-      "retailer_count": 16,
-      "observed_at": "2026-11-14T11:32:12.686724+00:00",
+      "retailer_count": 12,
+      "observed_at": "2026-11-28T11:00:38.85924+00:00",
       "condition_status": null
     },
     {
-      "mpn": "OLED65C6PUA",
+      "mpn": "OLED65G6WUA",
       "source": "HomeGadgets get_price by MPN (Toronto)",
-      "hg_product_id": "e64f6194-da22-41aa-b37d-1e98df1a5545",
-      "hg_name": "65 Inch LG OLED evo AI C6 4K Smart TV 2026",
-      "hg_model": "OLED65C6PUA",
-      "best_new_price_cad": 1799,
-      "retailer": "Electro Rive-Sud",
-      "retailer_count": 21,
-      "observed_at": "2026-11-22T02:55:14.171256+00:00",
-      "condition_status": "assumed_new"
+      "hg_product_id": "7f32c504-9f0d-4b24-ae3b-994fae04b058",
+      "hg_name": "65 Inch LG OLED evo AI G6 4K Smart TV 2026",
+      "hg_model": "OLED65G6WUA",
+      "best_new_price_cad": 2797.99,
+      "retailer": "2001 Audio Video",
+      "retailer_count": 17,
+      "observed_at": "2026-11-28T19:30:24.865565+00:00",
+      "condition_status": null
     }
   ],
   "offers": [
@@ -67,11 +91,11 @@
       "seller_url": "https://fairstore.shop",
       "price": 46.97,
       "currency": "CAD",
-      "product_url": "https://fairstore.shop/products/lg-oled-evo-c3-65-4k-uhd-smart-oled-tv-with-dolby-vision-atmos-gaming-mode-ai-processor-alexa-built-in?variant=68033114833045&_gsid=Fo8pR7vHeCJJ&utm_source=shopify&utm_medium=catalog",
+      "product_url": "https://fairstore.shop/products/lg-oled-evo-c3-65-4k-uhd-smart-oled-tv-with-dolby-vision-atmos-gaming-mode-ai-processor-alexa-built-in?variant=68033114833045&_gsid=x7QSC7wf7xza&utm_source=shopify&utm_medium=catalog",
       "condition": [
         "new"
       ],
-      "captured_at": "2026-11-25T19:05:55Z",
+      "captured_at": "2026-11-29T22:13:17Z",
       "reference": null,
       "verified_reference": false,
       "percent_of_reference": null,
@@ -79,71 +103,6 @@
       "excluded": false,
       "reasons": [],
       "reason": "No verified reference: no model number in the title."
-    },
-    {
-      "product_id": "gid://shopify/p/2qRQMIMYTZZ5VrU16xO6ZW",
-      "variant_id": "gid://shopify/ProductVariant/43218106286169",
-      "title": "Samsung S90F 65\" OLED 4K Vision AI Smart TV (QN65S90F)  - Fair",
-      "mpn": "QN65S90F",
-      "brand": "Samsung",
-      "merchant": "TVOUTLET.CA",
-      "seller_domain": "tvoutlet-ca.myshopify.com",
-      "seller_url": "https://www.tvoutlet.ca",
-      "price": 599.99,
-      "currency": "CAD",
-      "product_url": "https://www.tvoutlet.ca/products/samsung-s90f-65-oled-4k-vision-ai-smart-tv-qn65s90f-copy?variant=43218106286169&_gsid=Fo8pR7vHeCJJ&utm_source=shopify&utm_medium=catalog",
-      "condition": [
-        "secondhand"
-      ],
-      "captured_at": "2026-11-25T19:05:55Z",
-      "reference": null,
-      "verified_reference": false,
-      "percent_of_reference": null,
-      "status": "excluded",
-      "excluded": true,
-      "reasons": [
-        "Not new: Shopify lists the condition as secondhand."
-      ],
-      "reason": "Not new: Shopify lists the condition as secondhand."
-    },
-    {
-      "product_id": "gid://shopify/p/7M29FYWQG1nPaBZnx1YDCC",
-      "variant_id": "gid://shopify/ProductVariant/52951968874727",
-      "title": "LG 65\" Class  OLEDB6E Series - 4K OLED TV-  OLED65B6EUA (Six Months Warranty)",
-      "mpn": "OLED65B6EUA",
-      "brand": "LG",
-      "merchant": "TechSpirit Inc.",
-      "seller_domain": "tech-hub-services.myshopify.com",
-      "seller_url": "https://techspirit.ca",
-      "price": 997,
-      "currency": "CAD",
-      "product_url": "https://techspirit.ca/products/lg-65-class-oledb6e-series-4k-oled-tv-oled65b6eua-six-months-warranty?variant=52951968874727&_gsid=Fo8pR7vHeCJJ&utm_source=shopify&utm_medium=catalog",
-      "condition": [
-        "secondhand"
-      ],
-      "captured_at": "2026-11-25T19:05:55Z",
-      "reference": {
-        "mpn": "OLED65B6EUA",
-        "source": "HomeGadgets get_price by MPN (Toronto)",
-        "hg_product_id": "de1204bf-51c0-4657-8ddb-cafe93c4827a",
-        "hg_name": "65 Inch LG OLED AI B6E 4K Smart TV 2026",
-        "hg_model": "OLED65B6EUA",
-        "best_new_price_cad": 1297.99,
-        "retailer": "Costco",
-        "retailer_count": 16,
-        "observed_at": "2026-11-14T11:32:12.686724+00:00",
-        "condition_status": null
-      },
-      "verified_reference": true,
-      "percent_of_reference": 77,
-      "status": "excluded",
-      "excluded": true,
-      "reasons": [
-        "Not new: Shopify lists the condition as secondhand.",
-        "Not new by its title (\"Six Months Warranty\").",
-        "Below every verified new price for this model. Condition or seller not verified."
-      ],
-      "reason": "Not new: Shopify lists the condition as secondhand."
     },
     {
       "product_id": "gid://shopify/p/69EBMNnu8WzCUN2B1oVB8s",
@@ -156,11 +115,11 @@
       "seller_url": "https://gibbyselectronicsupermarket.ca",
       "price": 1297.99,
       "currency": "CAD",
-      "product_url": "https://gibbyselectronicsupermarket.ca/products/lg-oled65b6eua-65-oled-ai-b6e-4k-smart-tv-2026-model?variant=52294539247890&_gsid=Fo8pR7vHeCJJ&utm_source=shopify&utm_medium=catalog",
+      "product_url": "https://gibbyselectronicsupermarket.ca/products/lg-oled65b6eua-65-oled-ai-b6e-4k-smart-tv-2026-model?variant=52294539247890&_gsid=x7QSC7wf7xza&utm_source=shopify&utm_medium=catalog",
       "condition": [
         "new"
       ],
-      "captured_at": "2026-11-25T19:05:55Z",
+      "captured_at": "2026-11-29T22:13:17Z",
       "reference": {
         "mpn": "OLED65B6EUA",
         "source": "HomeGadgets get_price by MPN (Toronto)",
@@ -169,8 +128,8 @@
         "hg_model": "OLED65B6EUA",
         "best_new_price_cad": 1297.99,
         "retailer": "Costco",
-        "retailer_count": 16,
-        "observed_at": "2026-11-14T11:32:12.686724+00:00",
+        "retailer_count": 12,
+        "observed_at": "2026-11-28T11:00:38.85924+00:00",
         "condition_status": null
       },
       "verified_reference": true,
@@ -181,41 +140,28 @@
       "reason": null
     },
     {
-      "product_id": "gid://shopify/p/5leG5dbzetUWHxqpOdAbbJ",
-      "variant_id": "gid://shopify/ProductVariant/49564630286592",
-      "title": "LG OLED65C6PUA 65\" OLED 4K AI Smart TV – α11 AI Processor 4K Gen3, webOS 26 - Factory Refurbished",
-      "mpn": "OLED65C6PUA",
+      "product_id": "gid://shopify/p/4g1YfCu8xrH4NcLLjGsz9J",
+      "variant_id": "gid://shopify/ProductVariant/44179276497076",
+      "title": "LG 65\" Class 4K UHD OLED Web OS Smart TV with Dolby Vision B3 Series (OLED65B3PUA)",
+      "mpn": "OLED65B3PUA",
       "brand": "LG",
-      "merchant": "KJ Distribution",
-      "seller_domain": "kjdistribution.myshopify.com",
-      "seller_url": "https://kjdist.ca",
-      "price": 1699,
+      "merchant": "Bramptonbestdeals",
+      "seller_domain": "bramptonbestdeals.myshopify.com",
+      "seller_url": "https://bramptonbestdeals.com",
+      "price": 1299.99,
       "currency": "CAD",
-      "product_url": "https://kjdist.ca/products/lg-oled65c6pua-65-oled-4k-ai-smart-tv-%CE%B111-ai-processor-4k-gen3-webos-26-factory-refurbished?variant=49564630286592&_gsid=Fo8pR7vHeCJJ&utm_source=shopify&utm_medium=catalog",
+      "product_url": "https://bramptonbestdeals.com/products/lg-65-class-4k-uhd-oled-web-os-smart-tv-with-dolby-vision-b3-series-oled65b3pua?variant=44179276497076&_gsid=x7QSC7wf7xza&utm_source=shopify&utm_medium=catalog",
       "condition": [
         "secondhand"
       ],
-      "captured_at": "2026-11-25T19:05:55Z",
-      "reference": {
-        "mpn": "OLED65C6PUA",
-        "source": "HomeGadgets get_price by MPN (Toronto)",
-        "hg_product_id": "e64f6194-da22-41aa-b37d-1e98df1a5545",
-        "hg_name": "65 Inch LG OLED evo AI C6 4K Smart TV 2026",
-        "hg_model": "OLED65C6PUA",
-        "best_new_price_cad": 1799,
-        "retailer": "Electro Rive-Sud",
-        "retailer_count": 21,
-        "observed_at": "2026-11-22T02:55:14.171256+00:00",
-        "condition_status": "assumed_new"
-      },
-      "verified_reference": true,
-      "percent_of_reference": 94,
+      "captured_at": "2026-11-29T22:13:17Z",
+      "reference": null,
+      "verified_reference": false,
+      "percent_of_reference": null,
       "status": "excluded",
       "excluded": true,
       "reasons": [
-        "Not new: Shopify lists the condition as secondhand.",
-        "Not new by its title (\"Refurbished\").",
-        "Below every verified new price for this model. Condition or seller not verified."
+        "Not new: Shopify lists the condition as secondhand."
       ],
       "reason": "Not new: Shopify lists the condition as secondhand."
     },
@@ -230,11 +176,11 @@
       "seller_url": "https://electroniquehifi.ca",
       "price": 1998,
       "currency": "CAD",
-      "product_url": "https://electroniquehifi.ca/products/samsung-led-tv-65-qn65s90haexzc?variant=52014931378478&_gsid=Fo8pR7vHeCJJ&utm_source=shopify&utm_medium=catalog",
+      "product_url": "https://electroniquehifi.ca/products/samsung-led-tv-65-qn65s90haexzc?variant=52014931378478&_gsid=x7QSC7wf7xza&utm_source=shopify&utm_medium=catalog",
       "condition": [
         "new"
       ],
-      "captured_at": "2026-11-25T19:05:55Z",
+      "captured_at": "2026-11-29T22:13:17Z",
       "reference": {
         "mpn": "QN65S90HAEXZC",
         "source": "HomeGadgets snapshot (search_products, Toronto)",
@@ -242,8 +188,78 @@
         "hg_name": "65\" OLED S90H 4K Samsung Vision AI Smart TV (2026)",
         "best_new_price_cad": 1998,
         "retailer": "2001 Audio Video",
-        "retailer_count": 29,
+        "retailer_count": 28,
         "observed_at": null,
+        "condition_status": null
+      },
+      "verified_reference": true,
+      "percent_of_reference": 100,
+      "status": "eligible",
+      "excluded": false,
+      "reasons": [],
+      "reason": null
+    },
+    {
+      "product_id": "gid://shopify/p/5lHpVXt1Y5VtNfniUUqtfP",
+      "variant_id": "gid://shopify/ProductVariant/52294539772178",
+      "title": "LG OLED65G6SUB 65\" G6 OLED evo AI 4K Smart TV with Stand - 2026 Model",
+      "mpn": "OLED65G6SUB",
+      "brand": "LG",
+      "merchant": "Gibbys Electronic Supermarket Inc",
+      "seller_domain": "5b0cc9.myshopify.com",
+      "seller_url": "https://gibbyselectronicsupermarket.ca",
+      "price": 2797.99,
+      "currency": "CAD",
+      "product_url": "https://gibbyselectronicsupermarket.ca/products/lg-oled65g6sub-65-g6-oled-evo-ai-4k-smart-tv-with-stand-2026-model?variant=52294539772178&_gsid=x7QSC7wf7xza&utm_source=shopify&utm_medium=catalog",
+      "condition": [
+        "new"
+      ],
+      "captured_at": "2026-11-29T22:13:17Z",
+      "reference": {
+        "mpn": "OLED65G6SUB",
+        "source": "HomeGadgets get_price by MPN (Toronto)",
+        "hg_product_id": "6a182824-bc75-4f98-8a0e-ac8956063dee",
+        "hg_name": "65 Inch LG OLED evo AI G6 4K Smart TV 2026",
+        "hg_model": "OLED65G6SUB",
+        "best_new_price_cad": 2797.99,
+        "retailer": "Costco",
+        "retailer_count": 20,
+        "observed_at": "2026-11-28T11:02:31.561697+00:00",
+        "condition_status": "assumed_new"
+      },
+      "verified_reference": true,
+      "percent_of_reference": 100,
+      "status": "eligible",
+      "excluded": false,
+      "reasons": [],
+      "reason": null
+    },
+    {
+      "product_id": "gid://shopify/p/3SGlttfmUxXs1DUUMVqpks",
+      "variant_id": "gid://shopify/ProductVariant/52294541279506",
+      "title": "LG OLED65G6WUA 65\" G6 OLED evo AI 4K Smart TV with Wall Mount - 2026 Model",
+      "mpn": "OLED65G6WUA",
+      "brand": "LG",
+      "merchant": "Gibbys Electronic Supermarket Inc",
+      "seller_domain": "5b0cc9.myshopify.com",
+      "seller_url": "https://gibbyselectronicsupermarket.ca",
+      "price": 2797.99,
+      "currency": "CAD",
+      "product_url": "https://gibbyselectronicsupermarket.ca/products/lg-oled65g6wua-65-oled-evo-ai-g6-4k-smart-tv-2026-model?variant=52294541279506&_gsid=x7QSC7wf7xza&utm_source=shopify&utm_medium=catalog",
+      "condition": [
+        "new"
+      ],
+      "captured_at": "2026-11-29T22:13:17Z",
+      "reference": {
+        "mpn": "OLED65G6WUA",
+        "source": "HomeGadgets get_price by MPN (Toronto)",
+        "hg_product_id": "7f32c504-9f0d-4b24-ae3b-994fae04b058",
+        "hg_name": "65 Inch LG OLED evo AI G6 4K Smart TV 2026",
+        "hg_model": "OLED65G6WUA",
+        "best_new_price_cad": 2797.99,
+        "retailer": "2001 Audio Video",
+        "retailer_count": 17,
+        "observed_at": "2026-11-28T19:30:24.865565+00:00",
         "condition_status": null
       },
       "verified_reference": true,
@@ -264,11 +280,11 @@
       "seller_url": "https://www.ayreborn.com",
       "price": 2998,
       "currency": "CAD",
-      "product_url": "https://www.ayreborn.com/products/samsung-qn65s95h-2026-65-oled-tv?variant=53436196192563&_gsid=Fo8pR7vHeCJJ&utm_source=shopify&utm_medium=catalog",
+      "product_url": "https://www.ayreborn.com/products/samsung-qn65s95h-2026-65-oled-tv?variant=53436196192563&_gsid=x7QSC7wf7xza&utm_source=shopify&utm_medium=catalog",
       "condition": [
         "new"
       ],
-      "captured_at": "2026-11-25T19:05:55Z",
+      "captured_at": "2026-11-29T22:13:17Z",
       "reference": null,
       "verified_reference": false,
       "percent_of_reference": null,
@@ -276,42 +292,6 @@
       "excluded": false,
       "reasons": [],
       "reason": "No verified reference: HomeGadgets does not carry QN65S95H."
-    },
-    {
-      "product_id": "gid://shopify/p/2oiXOw6FZSLB5w2eVS29XZ",
-      "variant_id": "gid://shopify/ProductVariant/42190836269102",
-      "title": "Samsung 65\" OLED S90H 4K Vision AI Smart TV - QN65S90HAEXZC",
-      "mpn": "QN65S90HAEXZC",
-      "brand": "Samsung",
-      "merchant": "Leon's",
-      "seller_domain": "leons-furniture.myshopify.com",
-      "seller_url": "https://www.leons.ca",
-      "price": 777777,
-      "currency": "CAD",
-      "product_url": "https://www.leons.ca/products/samsung-65-oled-s90h-4k-vision-ai-smart-tv-qn65s90haexzc?variant=42190836269102&_gsid=Fo8pR7vHeCJJ&utm_source=shopify&utm_medium=catalog",
-      "condition": [
-        "new"
-      ],
-      "captured_at": "2026-11-25T19:05:55Z",
-      "reference": {
-        "mpn": "QN65S90HAEXZC",
-        "source": "HomeGadgets snapshot (search_products, Toronto)",
-        "hg_product_id": "adc6ff0a-15ae-4181-9539-21ef0891b0f8",
-        "hg_name": "65\" OLED S90H 4K Samsung Vision AI Smart TV (2026)",
-        "best_new_price_cad": 1998,
-        "retailer": "2001 Audio Video",
-        "retailer_count": 29,
-        "observed_at": null,
-        "condition_status": null
-      },
-      "verified_reference": true,
-      "percent_of_reference": 38928,
-      "status": "excluded",
-      "excluded": true,
-      "reasons": [
-        "Outlier: $777,777.00 is above $50,000."
-      ],
-      "reason": "Outlier: $777,777.00 is above $50,000."
     },
     {
       "product_id": "gid://shopify/p/47zttPfVkhRWP2P8mrKfH8",
@@ -324,25 +304,61 @@
       "seller_url": "https://www.thebrick.com",
       "price": 777777,
       "currency": "CAD",
-      "product_url": "https://www.thebrick.com/products/lg-65-c6-oled-4k-smart-webos-tv-oled65c6pua-acc-2026-model?variant=42108241018926&_gsid=Fo8pR7vHeCJJ&utm_source=shopify&utm_medium=catalog",
+      "product_url": "https://www.thebrick.com/products/lg-65-c6-oled-4k-smart-webos-tv-oled65c6pua-acc-2026-model?variant=42108241018926&_gsid=x7QSC7wf7xza&utm_source=shopify&utm_medium=catalog",
       "condition": [
         "new"
       ],
-      "captured_at": "2026-11-25T19:05:55Z",
+      "captured_at": "2026-11-29T22:13:17Z",
       "reference": {
         "mpn": "OLED65C6PUA",
         "source": "HomeGadgets get_price by MPN (Toronto)",
         "hg_product_id": "e64f6194-da22-41aa-b37d-1e98df1a5545",
         "hg_name": "65 Inch LG OLED evo AI C6 4K Smart TV 2026",
         "hg_model": "OLED65C6PUA",
-        "best_new_price_cad": 1799,
-        "retailer": "Electro Rive-Sud",
-        "retailer_count": 21,
-        "observed_at": "2026-11-22T02:55:14.171256+00:00",
+        "best_new_price_cad": 1997.99,
+        "retailer": "2001 Audio Video",
+        "retailer_count": 20,
+        "observed_at": "2026-11-28T19:30:24.865565+00:00",
         "condition_status": "assumed_new"
       },
       "verified_reference": true,
-      "percent_of_reference": 43234,
+      "percent_of_reference": 38928,
+      "status": "excluded",
+      "excluded": true,
+      "reasons": [
+        "Outlier: $777,777.00 is above $50,000."
+      ],
+      "reason": "Outlier: $777,777.00 is above $50,000."
+    },
+    {
+      "product_id": "gid://shopify/p/2oiXOw6FZSLB5w2eVS29XZ",
+      "variant_id": "gid://shopify/ProductVariant/42190836269102",
+      "title": "Samsung 65\" OLED S90H 4K Vision AI Smart TV - QN65S90HAEXZC",
+      "mpn": "QN65S90HAEXZC",
+      "brand": "Samsung",
+      "merchant": "Leon's",
+      "seller_domain": "leons-furniture.myshopify.com",
+      "seller_url": "https://www.leons.ca",
+      "price": 777777,
+      "currency": "CAD",
+      "product_url": "https://www.leons.ca/products/samsung-65-oled-s90h-4k-vision-ai-smart-tv-qn65s90haexzc?variant=42190836269102&_gsid=x7QSC7wf7xza&utm_source=shopify&utm_medium=catalog",
+      "condition": [
+        "new"
+      ],
+      "captured_at": "2026-11-29T22:13:17Z",
+      "reference": {
+        "mpn": "QN65S90HAEXZC",
+        "source": "HomeGadgets snapshot (search_products, Toronto)",
+        "hg_product_id": "adc6ff0a-15ae-4181-9539-21ef0891b0f8",
+        "hg_name": "65\" OLED S90H 4K Samsung Vision AI Smart TV (2026)",
+        "best_new_price_cad": 1998,
+        "retailer": "2001 Audio Video",
+        "retailer_count": 28,
+        "observed_at": null,
+        "condition_status": null
+      },
+      "verified_reference": true,
+      "percent_of_reference": 38928,
       "status": "excluded",
       "excluded": true,
       "reasons": [
@@ -361,25 +377,25 @@
       "seller_url": "https://www.leons.ca",
       "price": 777777,
       "currency": "CAD",
-      "product_url": "https://www.leons.ca/products/lg-65-4k-smart-oled-evo-ai-c6-webos-tv-oled65c6puaacc?variant=42155876155438&_gsid=Fo8pR7vHeCJJ&utm_source=shopify&utm_medium=catalog",
+      "product_url": "https://www.leons.ca/products/lg-65-4k-smart-oled-evo-ai-c6-webos-tv-oled65c6puaacc?variant=42155876155438&_gsid=x7QSC7wf7xza&utm_source=shopify&utm_medium=catalog",
       "condition": [
         "new"
       ],
-      "captured_at": "2026-11-25T19:05:55Z",
+      "captured_at": "2026-11-29T22:13:17Z",
       "reference": {
         "mpn": "OLED65C6PUA",
         "source": "HomeGadgets get_price by MPN (Toronto)",
         "hg_product_id": "e64f6194-da22-41aa-b37d-1e98df1a5545",
         "hg_name": "65 Inch LG OLED evo AI C6 4K Smart TV 2026",
         "hg_model": "OLED65C6PUA",
-        "best_new_price_cad": 1799,
-        "retailer": "Electro Rive-Sud",
-        "retailer_count": 21,
-        "observed_at": "2026-11-22T02:55:14.171256+00:00",
+        "best_new_price_cad": 1997.99,
+        "retailer": "2001 Audio Video",
+        "retailer_count": 20,
+        "observed_at": "2026-11-28T19:30:24.865565+00:00",
         "condition_status": "assumed_new"
       },
       "verified_reference": true,
-      "percent_of_reference": 43234,
+      "percent_of_reference": 38928,
       "status": "excluded",
       "excluded": true,
       "reasons": [
