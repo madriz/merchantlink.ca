@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-29T22:13:03Z",
+  "captured_at": "2026-12-06T22:12:44Z",
   "source": "HomeGadgets MCP, https://mcp.homegadgets.ca/mcp",
   "status": "ok",
   "query": "Cheapest 65-inch OLED TV, Samsung or LG, in Toronto.",
@@ -22,7 +22,7 @@
           "retailer": "Visions Electronics",
           "buy_link": "https://www.homegadgets.ca/go/bee22902-2468-449d-a469-afd7793ba3d0?channel=mcp",
           "in_stock": true,
-          "retailer_count": 5,
+          "retailer_count": 6,
           "homegadgets_links": {
             "full_pricing": {
               "url": "https://www.homegadgets.ca/tvs/lg-oled65b5pua-65-b5-4k-uhd-hdr-oled-smart-tv-2025",
@@ -41,103 +41,7 @@
           },
           "price_split_summary": "The best NEW price is $1,198.00 (Visions Electronics), and it is also the cheapest offer of any condition.",
           "condition_status": "verified_new",
-          "observed_at": "2026-11-28T16:30:24.643705+00:00"
-        },
-        {
-          "product_id": "04ca07fe-32aa-46d6-b35c-0a2004baea83",
-          "name": "65\" OLED S84F 4K Samsung Vision AI Smart TV",
-          "brand": "Samsung",
-          "model_number": "QN65S84FAEXZC",
-          "size_in": 65,
-          "panel": "OLED",
-          "best_new_price_cad": 1299.99,
-          "retailer": "Samsung Canada",
-          "buy_link": "https://www.homegadgets.ca/go/0f9b4e90-badc-42d5-b7f2-5e3439299a7a?channel=mcp",
-          "in_stock": true,
-          "retailer_count": 1,
-          "homegadgets_links": {
-            "full_pricing": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s84faexzc-65-oled-s84f-4k-samsung-vision-ai-smart-tv",
-              "label": {
-                "en": "Full pricing on HomeGadgets",
-                "fr": "Prix complets sur HomeGadgets"
-              }
-            },
-            "amazon": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s84faexzc-65-oled-s84f-4k-samsung-vision-ai-smart-tv#amazon",
-              "label": {
-                "en": "Check Amazon.ca on HomeGadgets",
-                "fr": "Vérifier Amazon.ca sur HomeGadgets"
-              }
-            }
-          },
-          "price_split_summary": "The best NEW price is $1,299.99 (Samsung Canada), and it is also the cheapest offer of any condition.",
-          "condition_status": "assumed_new",
-          "observed_at": "2026-11-21T10:23:12.558353+00:00"
-        },
-        {
-          "product_id": "e6681b7d-ea7a-4580-a00e-ed034d7511a8",
-          "name": "65\" OLED S85H 4K Samsung Vision AI Smart TV (2026)",
-          "brand": "Samsung",
-          "model_number": "QN65S85HAEXZC",
-          "size_in": 65,
-          "panel": "OLED",
-          "best_new_price_cad": 1398,
-          "retailer": "Electronique Hi-Fi",
-          "buy_link": "https://www.homegadgets.ca/go/68e8ebb3-e137-4831-a89f-d3aba2914634?channel=mcp",
-          "in_stock": true,
-          "retailer_count": 28,
-          "homegadgets_links": {
-            "full_pricing": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85haexzc-65-oled-s85h-4k-samsung-vision-ai-smart-tv",
-              "label": {
-                "en": "Full pricing on HomeGadgets",
-                "fr": "Prix complets sur HomeGadgets"
-              }
-            },
-            "amazon": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85haexzc-65-oled-s85h-4k-samsung-vision-ai-smart-tv#amazon",
-              "label": {
-                "en": "Check Amazon.ca on HomeGadgets",
-                "fr": "Vérifier Amazon.ca sur HomeGadgets"
-              }
-            }
-          },
-          "price_split_summary": "The best NEW price is $1,398.00 (Electronique Hi-Fi), and it is also the cheapest offer of any condition.",
-          "condition_status": "assumed_new",
-          "observed_at": "2026-11-28T14:21:12.073224+00:00"
-        },
-        {
-          "product_id": "1a98f6d4-a027-41f4-b82b-c24e35e307d1",
-          "name": "65\" OLED S88H 4K Samsung Vision AI Smart TV (2026)",
-          "brand": "Samsung",
-          "model_number": "QN65S88HAEXZC",
-          "size_in": 65,
-          "panel": "OLED",
-          "best_new_price_cad": 1398,
-          "retailer": "Visions Electronics",
-          "buy_link": "https://www.homegadgets.ca/go/b07c3dd6-6e31-4bc2-a885-5142e0ae5f4a?channel=mcp",
-          "in_stock": true,
-          "retailer_count": 5,
-          "homegadgets_links": {
-            "full_pricing": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s88haexzc-65-oled-s88h-4k-samsung-vision-ai-smart-tv",
-              "label": {
-                "en": "Full pricing on HomeGadgets",
-                "fr": "Prix complets sur HomeGadgets"
-              }
-            },
-            "amazon": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s88haexzc-65-oled-s88h-4k-samsung-vision-ai-smart-tv#amazon",
-              "label": {
-                "en": "Check Amazon.ca on HomeGadgets",
-                "fr": "Vérifier Amazon.ca sur HomeGadgets"
-              }
-            }
-          },
-          "price_split_summary": "The best NEW price is $1,398.00 (Visions Electronics), and it is also the cheapest offer of any condition.",
-          "condition_status": "verified_new",
-          "observed_at": "2026-11-28T16:30:24.643705+00:00"
+          "observed_at": "2026-12-05T16:30:44.182025+00:00"
         },
         {
           "product_id": "d350f85c-d343-4cc3-a844-80b522017105",
@@ -167,9 +71,41 @@
               }
             }
           },
-          "price_split_summary": null,
-          "condition_status": null,
-          "observed_at": null
+          "price_split_summary": "The best NEW price is $1,495.97 (Best Buy Canada), and it is also the cheapest offer of any condition.",
+          "condition_status": "verified_new",
+          "observed_at": "2026-12-05T10:16:20.771515+00:00"
+        },
+        {
+          "product_id": "e6681b7d-ea7a-4580-a00e-ed034d7511a8",
+          "name": "65\" OLED S85H 4K Samsung Vision AI Smart TV (2026)",
+          "brand": "Samsung",
+          "model_number": "QN65S85HAEXZC",
+          "size_in": 65,
+          "panel": "OLED",
+          "best_new_price_cad": 1498,
+          "retailer": "Costco",
+          "buy_link": "https://www.homegadgets.ca/go/375b546e-57cf-4e87-b546-9c0d4961e4f2?channel=mcp",
+          "in_stock": true,
+          "retailer_count": 28,
+          "homegadgets_links": {
+            "full_pricing": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85haexzc-65-oled-s85h-4k-samsung-vision-ai-smart-tv",
+              "label": {
+                "en": "Full pricing on HomeGadgets",
+                "fr": "Prix complets sur HomeGadgets"
+              }
+            },
+            "amazon": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85haexzc-65-oled-s85h-4k-samsung-vision-ai-smart-tv#amazon",
+              "label": {
+                "en": "Check Amazon.ca on HomeGadgets",
+                "fr": "Vérifier Amazon.ca sur HomeGadgets"
+              }
+            }
+          },
+          "price_split_summary": "The best NEW price is $1,498.00 (Costco), and it is also the cheapest offer of any condition.",
+          "condition_status": "assumed_new",
+          "observed_at": "2026-12-03T13:56:07.257592+00:00"
         },
         {
           "product_id": "f4ba50d3-5fae-435b-a069-518ebeaebccb",
@@ -199,41 +135,9 @@
               }
             }
           },
-          "price_split_summary": null,
-          "condition_status": null,
-          "observed_at": null
-        },
-        {
-          "product_id": "f5268cd3-a1e5-4d62-8134-555a28957fa5",
-          "name": "LG 65\" C3 4K OLED evo Smart TV | Téléviseur intelligent DELO evo LG de série C3 4K de 65 po",
-          "brand": "LG",
-          "model_number": "65C3OLED",
-          "size_in": 65,
-          "panel": "OLED",
-          "best_new_price_cad": 1699.13,
-          "retailer": "The Brick",
-          "buy_link": "https://www.homegadgets.ca/go/9f7d6bd4-3dff-46b6-9eb8-7727b504fbf7?channel=mcp",
-          "in_stock": true,
-          "retailer_count": 1,
-          "homegadgets_links": {
-            "full_pricing": {
-              "url": "https://www.homegadgets.ca/tvs/lg-65c3oled-65-c3-4k-oled-evo-smart-tv-t-l-viseur-intelligent",
-              "label": {
-                "en": "Full pricing on HomeGadgets",
-                "fr": "Prix complets sur HomeGadgets"
-              }
-            },
-            "amazon": {
-              "url": "https://www.homegadgets.ca/tvs/lg-65c3oled-65-c3-4k-oled-evo-smart-tv-t-l-viseur-intelligent#amazon",
-              "label": {
-                "en": "Check Amazon.ca on HomeGadgets",
-                "fr": "Vérifier Amazon.ca sur HomeGadgets"
-              }
-            }
-          },
-          "price_split_summary": null,
-          "condition_status": null,
-          "observed_at": null
+          "price_split_summary": "The best NEW price is $1,569.00 (Leon's), and it is also the cheapest offer of any condition.",
+          "condition_status": "assumed_new",
+          "observed_at": "2026-12-06T13:12:32.305135+00:00"
         },
         {
           "product_id": "d8bc031b-cd2e-49c9-897e-3a96ad7cbeaa",
@@ -242,7 +146,7 @@
           "model_number": "OLED65G3PUA",
           "size_in": 65,
           "panel": "OLED",
-          "best_new_price_cad": 1798,
+          "best_new_price_cad": 1598,
           "retailer": "Visions Electronics",
           "buy_link": "https://www.homegadgets.ca/go/7c65cc1d-da23-4cc5-824e-51137499c984?channel=mcp",
           "in_stock": true,
@@ -268,6 +172,70 @@
           "observed_at": null
         },
         {
+          "product_id": "a3f9f883-1833-4f42-8493-3fdf1cb56f30",
+          "name": "OLED Ultra HD 4K TV 65\"",
+          "brand": "LG",
+          "model_number": "OLED65G4SUB",
+          "size_in": 65,
+          "panel": "OLED",
+          "best_new_price_cad": 1698,
+          "retailer": "Visions Electronics",
+          "buy_link": "https://www.homegadgets.ca/go/51082ed5-d3eb-4f59-b321-0382d626cf4a?channel=mcp",
+          "in_stock": true,
+          "retailer_count": 2,
+          "homegadgets_links": {
+            "full_pricing": {
+              "url": "https://www.homegadgets.ca/tvs/lg-oled65g4sub-oled-ultra-hd-4k-tv-65",
+              "label": {
+                "en": "Full pricing on HomeGadgets",
+                "fr": "Prix complets sur HomeGadgets"
+              }
+            },
+            "amazon": {
+              "url": "https://www.homegadgets.ca/tvs/lg-oled65g4sub-oled-ultra-hd-4k-tv-65#amazon",
+              "label": {
+                "en": "Check Amazon.ca on HomeGadgets",
+                "fr": "Vérifier Amazon.ca sur HomeGadgets"
+              }
+            }
+          },
+          "price_split_summary": null,
+          "condition_status": null,
+          "observed_at": null
+        },
+        {
+          "product_id": "1a98f6d4-a027-41f4-b82b-c24e35e307d1",
+          "name": "65\" OLED S88H 4K Samsung Vision AI Smart TV (2026)",
+          "brand": "Samsung",
+          "model_number": "QN65S88HAEXZC",
+          "size_in": 65,
+          "panel": "OLED",
+          "best_new_price_cad": 1798,
+          "retailer": "Visions Electronics",
+          "buy_link": "https://www.homegadgets.ca/go/b07c3dd6-6e31-4bc2-a885-5142e0ae5f4a?channel=mcp",
+          "in_stock": true,
+          "retailer_count": 7,
+          "homegadgets_links": {
+            "full_pricing": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s88haexzc-65-oled-s88h-4k-samsung-vision-ai-smart-tv",
+              "label": {
+                "en": "Full pricing on HomeGadgets",
+                "fr": "Prix complets sur HomeGadgets"
+              }
+            },
+            "amazon": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s88haexzc-65-oled-s88h-4k-samsung-vision-ai-smart-tv#amazon",
+              "label": {
+                "en": "Check Amazon.ca on HomeGadgets",
+                "fr": "Vérifier Amazon.ca sur HomeGadgets"
+              }
+            }
+          },
+          "price_split_summary": null,
+          "condition_status": null,
+          "observed_at": null
+        },
+        {
           "product_id": "adc6ff0a-15ae-4181-9539-21ef0891b0f8",
           "name": "65\" OLED S90H 4K Samsung Vision AI Smart TV (2026)",
           "brand": "Samsung",
@@ -275,10 +243,10 @@
           "size_in": 65,
           "panel": "OLED",
           "best_new_price_cad": 1998,
-          "retailer": "2001 Audio Video",
-          "buy_link": "https://www.homegadgets.ca/go/e25d3387-e4e7-4f5d-b3cb-b03fac2d780e?channel=mcp",
+          "retailer": "Costco",
+          "buy_link": "https://www.homegadgets.ca/go/9af602c1-fba3-4e90-ac0d-5a3c280aec5a?channel=mcp",
           "in_stock": true,
-          "retailer_count": 28,
+          "retailer_count": 27,
           "homegadgets_links": {
             "full_pricing": {
               "url": "https://www.homegadgets.ca/tvs/samsung-qn65s90haexzc-65-oled-s90h-4k-samsung-vision-ai-smart-tv",
@@ -300,27 +268,59 @@
           "observed_at": null
         },
         {
-          "product_id": "2e77ae60-a217-47e5-8322-f96511a4962b",
-          "name": "Samsung S95C 65\" OLED 4K TV | Téléviseur DELO Samsung S95C 4K de 65 po",
+          "product_id": "4b8964d8-c9b7-40ec-b626-919589306a3f",
+          "name": "Samsung 65\" OLED S95F 4K Vision AI Smart TV",
           "brand": "Samsung",
-          "model_number": "QN55S95CFXZC",
+          "model_number": "QN65S95FAFXZC",
           "size_in": 65,
           "panel": "OLED",
-          "best_new_price_cad": 1998.13,
-          "retailer": "The Brick",
-          "buy_link": "https://www.homegadgets.ca/go/b42cb409-8dea-45d2-9be8-f6dcec7f019c?channel=mcp",
+          "best_new_price_cad": 1998,
+          "retailer": "Visions Electronics",
+          "buy_link": "https://www.homegadgets.ca/go/5b000214-57be-4c22-89fa-7a72b7335f50?channel=mcp",
           "in_stock": true,
-          "retailer_count": 1,
+          "retailer_count": 3,
           "homegadgets_links": {
             "full_pricing": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn55s95cfxzc-s95c-65-oled-4k-tv-t-l-viseur-delo-samsung",
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s95fafxzc-65-oled-s95f-4k-vision-ai-smart-tv",
               "label": {
                 "en": "Full pricing on HomeGadgets",
                 "fr": "Prix complets sur HomeGadgets"
               }
             },
             "amazon": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn55s95cfxzc-s95c-65-oled-4k-tv-t-l-viseur-delo-samsung#amazon",
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s95fafxzc-65-oled-s95f-4k-vision-ai-smart-tv#amazon",
+              "label": {
+                "en": "Check Amazon.ca on HomeGadgets",
+                "fr": "Vérifier Amazon.ca sur HomeGadgets"
+              }
+            }
+          },
+          "price_split_summary": null,
+          "condition_status": null,
+          "observed_at": null
+        },
+        {
+          "product_id": "75daad32-4100-45db-8bb2-26ed4fae1e41",
+          "name": "65\" OLED S85F 4K Vision AI Smart TV",
+          "brand": "Samsung",
+          "model_number": "QN65S85FAFXZC",
+          "size_in": 65,
+          "panel": "OLED",
+          "best_new_price_cad": 2299.13,
+          "retailer": "The Brick",
+          "buy_link": "https://www.homegadgets.ca/go/57e24c7c-4d77-4253-8ff5-657735f3283d?channel=mcp",
+          "in_stock": true,
+          "retailer_count": 3,
+          "homegadgets_links": {
+            "full_pricing": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85fafxzc-65-oled-s85f-4k-vision-ai-smart-tv",
+              "label": {
+                "en": "Full pricing on HomeGadgets",
+                "fr": "Prix complets sur HomeGadgets"
+              }
+            },
+            "amazon": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85fafxzc-65-oled-s85f-4k-vision-ai-smart-tv#amazon",
               "label": {
                 "en": "Check Amazon.ca on HomeGadgets",
                 "fr": "Vérifier Amazon.ca sur HomeGadgets"
@@ -349,7 +349,7 @@
           "retailer": "Visions Electronics",
           "buy_link": "https://www.homegadgets.ca/go/bee22902-2468-449d-a469-afd7793ba3d0?channel=mcp",
           "in_stock": true,
-          "retailer_count": 5,
+          "retailer_count": 6,
           "homegadgets_links": {
             "full_pricing": {
               "url": "https://www.homegadgets.ca/tvs/lg-oled65b5pua-65-b5-4k-uhd-hdr-oled-smart-tv-2025",
@@ -368,103 +368,7 @@
           },
           "price_split_summary": "The best NEW price is $1,198.00 (Visions Electronics), and it is also the cheapest offer of any condition.",
           "condition_status": "verified_new",
-          "observed_at": "2026-11-28T16:30:24.643705+00:00"
-        },
-        {
-          "product_id": "04ca07fe-32aa-46d6-b35c-0a2004baea83",
-          "name": "65\" OLED S84F 4K Samsung Vision AI Smart TV",
-          "brand": "Samsung",
-          "model_number": "QN65S84FAEXZC",
-          "size_in": 65,
-          "panel": "OLED",
-          "best_new_price_cad": 1299.99,
-          "retailer": "Samsung Canada",
-          "buy_link": "https://www.homegadgets.ca/go/0f9b4e90-badc-42d5-b7f2-5e3439299a7a?channel=mcp",
-          "in_stock": true,
-          "retailer_count": 1,
-          "homegadgets_links": {
-            "full_pricing": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s84faexzc-65-oled-s84f-4k-samsung-vision-ai-smart-tv",
-              "label": {
-                "en": "Full pricing on HomeGadgets",
-                "fr": "Prix complets sur HomeGadgets"
-              }
-            },
-            "amazon": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s84faexzc-65-oled-s84f-4k-samsung-vision-ai-smart-tv#amazon",
-              "label": {
-                "en": "Check Amazon.ca on HomeGadgets",
-                "fr": "Vérifier Amazon.ca sur HomeGadgets"
-              }
-            }
-          },
-          "price_split_summary": "The best NEW price is $1,299.99 (Samsung Canada), and it is also the cheapest offer of any condition.",
-          "condition_status": "assumed_new",
-          "observed_at": "2026-11-21T10:23:12.558353+00:00"
-        },
-        {
-          "product_id": "e6681b7d-ea7a-4580-a00e-ed034d7511a8",
-          "name": "65\" OLED S85H 4K Samsung Vision AI Smart TV (2026)",
-          "brand": "Samsung",
-          "model_number": "QN65S85HAEXZC",
-          "size_in": 65,
-          "panel": "OLED",
-          "best_new_price_cad": 1398,
-          "retailer": "Electronique Hi-Fi",
-          "buy_link": "https://www.homegadgets.ca/go/68e8ebb3-e137-4831-a89f-d3aba2914634?channel=mcp",
-          "in_stock": true,
-          "retailer_count": 26,
-          "homegadgets_links": {
-            "full_pricing": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85haexzc-65-oled-s85h-4k-samsung-vision-ai-smart-tv",
-              "label": {
-                "en": "Full pricing on HomeGadgets",
-                "fr": "Prix complets sur HomeGadgets"
-              }
-            },
-            "amazon": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85haexzc-65-oled-s85h-4k-samsung-vision-ai-smart-tv#amazon",
-              "label": {
-                "en": "Check Amazon.ca on HomeGadgets",
-                "fr": "Vérifier Amazon.ca sur HomeGadgets"
-              }
-            }
-          },
-          "price_split_summary": "The best NEW price is $1,398.00 (Electronique Hi-Fi), and it is also the cheapest offer of any condition.",
-          "condition_status": "assumed_new",
-          "observed_at": "2026-11-28T14:21:12.073224+00:00"
-        },
-        {
-          "product_id": "1a98f6d4-a027-41f4-b82b-c24e35e307d1",
-          "name": "65\" OLED S88H 4K Samsung Vision AI Smart TV (2026)",
-          "brand": "Samsung",
-          "model_number": "QN65S88HAEXZC",
-          "size_in": 65,
-          "panel": "OLED",
-          "best_new_price_cad": 1398,
-          "retailer": "Visions Electronics",
-          "buy_link": "https://www.homegadgets.ca/go/b07c3dd6-6e31-4bc2-a885-5142e0ae5f4a?channel=mcp",
-          "in_stock": true,
-          "retailer_count": 5,
-          "homegadgets_links": {
-            "full_pricing": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s88haexzc-65-oled-s88h-4k-samsung-vision-ai-smart-tv",
-              "label": {
-                "en": "Full pricing on HomeGadgets",
-                "fr": "Prix complets sur HomeGadgets"
-              }
-            },
-            "amazon": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s88haexzc-65-oled-s88h-4k-samsung-vision-ai-smart-tv#amazon",
-              "label": {
-                "en": "Check Amazon.ca on HomeGadgets",
-                "fr": "Vérifier Amazon.ca sur HomeGadgets"
-              }
-            }
-          },
-          "price_split_summary": "The best NEW price is $1,398.00 (Visions Electronics), and it is also the cheapest offer of any condition.",
-          "condition_status": "verified_new",
-          "observed_at": "2026-11-28T16:30:24.643705+00:00"
+          "observed_at": "2026-12-05T16:30:44.182025+00:00"
         },
         {
           "product_id": "d350f85c-d343-4cc3-a844-80b522017105",
@@ -494,9 +398,41 @@
               }
             }
           },
-          "price_split_summary": null,
-          "condition_status": null,
-          "observed_at": null
+          "price_split_summary": "The best NEW price is $1,495.97 (Best Buy Canada), and it is also the cheapest offer of any condition.",
+          "condition_status": "verified_new",
+          "observed_at": "2026-12-05T10:16:20.771515+00:00"
+        },
+        {
+          "product_id": "e6681b7d-ea7a-4580-a00e-ed034d7511a8",
+          "name": "65\" OLED S85H 4K Samsung Vision AI Smart TV (2026)",
+          "brand": "Samsung",
+          "model_number": "QN65S85HAEXZC",
+          "size_in": 65,
+          "panel": "OLED",
+          "best_new_price_cad": 1498,
+          "retailer": "Costco",
+          "buy_link": "https://www.homegadgets.ca/go/375b546e-57cf-4e87-b546-9c0d4961e4f2?channel=mcp",
+          "in_stock": true,
+          "retailer_count": 26,
+          "homegadgets_links": {
+            "full_pricing": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85haexzc-65-oled-s85h-4k-samsung-vision-ai-smart-tv",
+              "label": {
+                "en": "Full pricing on HomeGadgets",
+                "fr": "Prix complets sur HomeGadgets"
+              }
+            },
+            "amazon": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85haexzc-65-oled-s85h-4k-samsung-vision-ai-smart-tv#amazon",
+              "label": {
+                "en": "Check Amazon.ca on HomeGadgets",
+                "fr": "Vérifier Amazon.ca sur HomeGadgets"
+              }
+            }
+          },
+          "price_split_summary": "The best NEW price is $1,498.00 (Costco), and it is also the cheapest offer of any condition.",
+          "condition_status": "assumed_new",
+          "observed_at": "2026-12-03T13:56:07.257592+00:00"
         },
         {
           "product_id": "f4ba50d3-5fae-435b-a069-518ebeaebccb",
@@ -526,41 +462,9 @@
               }
             }
           },
-          "price_split_summary": null,
-          "condition_status": null,
-          "observed_at": null
-        },
-        {
-          "product_id": "f5268cd3-a1e5-4d62-8134-555a28957fa5",
-          "name": "LG 65\" C3 4K OLED evo Smart TV | Téléviseur intelligent DELO evo LG de série C3 4K de 65 po",
-          "brand": "LG",
-          "model_number": "65C3OLED",
-          "size_in": 65,
-          "panel": "OLED",
-          "best_new_price_cad": 1699.13,
-          "retailer": "The Brick",
-          "buy_link": "https://www.homegadgets.ca/go/9f7d6bd4-3dff-46b6-9eb8-7727b504fbf7?channel=mcp",
-          "in_stock": true,
-          "retailer_count": 1,
-          "homegadgets_links": {
-            "full_pricing": {
-              "url": "https://www.homegadgets.ca/tvs/lg-65c3oled-65-c3-4k-oled-evo-smart-tv-t-l-viseur-intelligent",
-              "label": {
-                "en": "Full pricing on HomeGadgets",
-                "fr": "Prix complets sur HomeGadgets"
-              }
-            },
-            "amazon": {
-              "url": "https://www.homegadgets.ca/tvs/lg-65c3oled-65-c3-4k-oled-evo-smart-tv-t-l-viseur-intelligent#amazon",
-              "label": {
-                "en": "Check Amazon.ca on HomeGadgets",
-                "fr": "Vérifier Amazon.ca sur HomeGadgets"
-              }
-            }
-          },
-          "price_split_summary": null,
-          "condition_status": null,
-          "observed_at": null
+          "price_split_summary": "The best NEW price is $1,569.00 (Leon's), and it is also the cheapest offer of any condition.",
+          "condition_status": "assumed_new",
+          "observed_at": "2026-12-06T13:12:32.305135+00:00"
         },
         {
           "product_id": "d8bc031b-cd2e-49c9-897e-3a96ad7cbeaa",
@@ -569,7 +473,7 @@
           "model_number": "OLED65G3PUA",
           "size_in": 65,
           "panel": "OLED",
-          "best_new_price_cad": 1798,
+          "best_new_price_cad": 1598,
           "retailer": "Visions Electronics",
           "buy_link": "https://www.homegadgets.ca/go/7c65cc1d-da23-4cc5-824e-51137499c984?channel=mcp",
           "in_stock": true,
@@ -595,6 +499,70 @@
           "observed_at": null
         },
         {
+          "product_id": "a3f9f883-1833-4f42-8493-3fdf1cb56f30",
+          "name": "OLED Ultra HD 4K TV 65\"",
+          "brand": "LG",
+          "model_number": "OLED65G4SUB",
+          "size_in": 65,
+          "panel": "OLED",
+          "best_new_price_cad": 1698,
+          "retailer": "Visions Electronics",
+          "buy_link": "https://www.homegadgets.ca/go/51082ed5-d3eb-4f59-b321-0382d626cf4a?channel=mcp",
+          "in_stock": true,
+          "retailer_count": 2,
+          "homegadgets_links": {
+            "full_pricing": {
+              "url": "https://www.homegadgets.ca/tvs/lg-oled65g4sub-oled-ultra-hd-4k-tv-65",
+              "label": {
+                "en": "Full pricing on HomeGadgets",
+                "fr": "Prix complets sur HomeGadgets"
+              }
+            },
+            "amazon": {
+              "url": "https://www.homegadgets.ca/tvs/lg-oled65g4sub-oled-ultra-hd-4k-tv-65#amazon",
+              "label": {
+                "en": "Check Amazon.ca on HomeGadgets",
+                "fr": "Vérifier Amazon.ca sur HomeGadgets"
+              }
+            }
+          },
+          "price_split_summary": null,
+          "condition_status": null,
+          "observed_at": null
+        },
+        {
+          "product_id": "1a98f6d4-a027-41f4-b82b-c24e35e307d1",
+          "name": "65\" OLED S88H 4K Samsung Vision AI Smart TV (2026)",
+          "brand": "Samsung",
+          "model_number": "QN65S88HAEXZC",
+          "size_in": 65,
+          "panel": "OLED",
+          "best_new_price_cad": 1798,
+          "retailer": "Visions Electronics",
+          "buy_link": "https://www.homegadgets.ca/go/b07c3dd6-6e31-4bc2-a885-5142e0ae5f4a?channel=mcp",
+          "in_stock": true,
+          "retailer_count": 7,
+          "homegadgets_links": {
+            "full_pricing": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s88haexzc-65-oled-s88h-4k-samsung-vision-ai-smart-tv",
+              "label": {
+                "en": "Full pricing on HomeGadgets",
+                "fr": "Prix complets sur HomeGadgets"
+              }
+            },
+            "amazon": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s88haexzc-65-oled-s88h-4k-samsung-vision-ai-smart-tv#amazon",
+              "label": {
+                "en": "Check Amazon.ca on HomeGadgets",
+                "fr": "Vérifier Amazon.ca sur HomeGadgets"
+              }
+            }
+          },
+          "price_split_summary": null,
+          "condition_status": null,
+          "observed_at": null
+        },
+        {
           "product_id": "adc6ff0a-15ae-4181-9539-21ef0891b0f8",
           "name": "65\" OLED S90H 4K Samsung Vision AI Smart TV (2026)",
           "brand": "Samsung",
@@ -602,10 +570,10 @@
           "size_in": 65,
           "panel": "OLED",
           "best_new_price_cad": 1998,
-          "retailer": "2001 Audio Video",
-          "buy_link": "https://www.homegadgets.ca/go/e25d3387-e4e7-4f5d-b3cb-b03fac2d780e?channel=mcp",
+          "retailer": "Costco",
+          "buy_link": "https://www.homegadgets.ca/go/9af602c1-fba3-4e90-ac0d-5a3c280aec5a?channel=mcp",
           "in_stock": true,
-          "retailer_count": 26,
+          "retailer_count": 25,
           "homegadgets_links": {
             "full_pricing": {
               "url": "https://www.homegadgets.ca/tvs/samsung-qn65s90haexzc-65-oled-s90h-4k-samsung-vision-ai-smart-tv",
@@ -627,27 +595,59 @@
           "observed_at": null
         },
         {
-          "product_id": "2e77ae60-a217-47e5-8322-f96511a4962b",
-          "name": "Samsung S95C 65\" OLED 4K TV | Téléviseur DELO Samsung S95C 4K de 65 po",
+          "product_id": "4b8964d8-c9b7-40ec-b626-919589306a3f",
+          "name": "Samsung 65\" OLED S95F 4K Vision AI Smart TV",
           "brand": "Samsung",
-          "model_number": "QN55S95CFXZC",
+          "model_number": "QN65S95FAFXZC",
           "size_in": 65,
           "panel": "OLED",
-          "best_new_price_cad": 1998.13,
-          "retailer": "The Brick",
-          "buy_link": "https://www.homegadgets.ca/go/b42cb409-8dea-45d2-9be8-f6dcec7f019c?channel=mcp",
+          "best_new_price_cad": 1998,
+          "retailer": "Visions Electronics",
+          "buy_link": "https://www.homegadgets.ca/go/5b000214-57be-4c22-89fa-7a72b7335f50?channel=mcp",
           "in_stock": true,
-          "retailer_count": 1,
+          "retailer_count": 3,
           "homegadgets_links": {
             "full_pricing": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn55s95cfxzc-s95c-65-oled-4k-tv-t-l-viseur-delo-samsung",
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s95fafxzc-65-oled-s95f-4k-vision-ai-smart-tv",
               "label": {
                 "en": "Full pricing on HomeGadgets",
                 "fr": "Prix complets sur HomeGadgets"
               }
             },
             "amazon": {
-              "url": "https://www.homegadgets.ca/tvs/samsung-qn55s95cfxzc-s95c-65-oled-4k-tv-t-l-viseur-delo-samsung#amazon",
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s95fafxzc-65-oled-s95f-4k-vision-ai-smart-tv#amazon",
+              "label": {
+                "en": "Check Amazon.ca on HomeGadgets",
+                "fr": "Vérifier Amazon.ca sur HomeGadgets"
+              }
+            }
+          },
+          "price_split_summary": null,
+          "condition_status": null,
+          "observed_at": null
+        },
+        {
+          "product_id": "75daad32-4100-45db-8bb2-26ed4fae1e41",
+          "name": "65\" OLED S85F 4K Vision AI Smart TV",
+          "brand": "Samsung",
+          "model_number": "QN65S85FAFXZC",
+          "size_in": 65,
+          "panel": "OLED",
+          "best_new_price_cad": 2299.13,
+          "retailer": "The Brick",
+          "buy_link": "https://www.homegadgets.ca/go/57e24c7c-4d77-4253-8ff5-657735f3283d?channel=mcp",
+          "in_stock": true,
+          "retailer_count": 3,
+          "homegadgets_links": {
+            "full_pricing": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85fafxzc-65-oled-s85f-4k-vision-ai-smart-tv",
+              "label": {
+                "en": "Full pricing on HomeGadgets",
+                "fr": "Prix complets sur HomeGadgets"
+              }
+            },
+            "amazon": {
+              "url": "https://www.homegadgets.ca/tvs/samsung-qn65s85fafxzc-65-oled-s85f-4k-vision-ai-smart-tv#amazon",
               "label": {
                 "en": "Check Amazon.ca on HomeGadgets",
                 "fr": "Vérifier Amazon.ca sur HomeGadgets"
