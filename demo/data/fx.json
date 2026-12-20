@@ -1,9 +1,9 @@
 {
-  "captured_at": "2026-12-13T22:14:53Z",
+  "captured_at": "2026-12-20T22:15:21Z",
   "source": "Bank of Canada Valet API, FXUSDCAD",
   "status": "ok",
   "series": "FXUSDCAD",
-  "date": "2026-12-11",
-  "usd_cad": 1.4371,
+  "date": "2026-12-18",
+  "usd_cad": 1.4426,
   "note": "1 USD in CAD. Display only. Prices are not converted for ranking."
 }
